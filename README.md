@@ -1,2 +1,2 @@
 # EdVyro-Data-Analytics-Internship
-intership project
+Internship project
